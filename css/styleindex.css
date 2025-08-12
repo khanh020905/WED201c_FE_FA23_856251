@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.container-fluid {
+    padding: 0;
+    margin: 0;
+}
+
+/* header */
+
+.header {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.header-title {
+    color: red;
+    font-style: italic;
+    font-weight: bolder;
+    margin-top: 110px;
+}
+
+.header-logo img {
+    width: 45%;
+    height: 140px;
+    margin-top: 15px;
+}
+
+.header-search {
+    width: 34%;
+    margin-top: 117px;
+    margin-left: -22px;
+}
+
+/* menu */
+
+.menu ul {
+    margin-left: 330px;
+}
+
+/* title */
+
+.title {
+    text-align: center;
+    color: #0EC0C3;
+}
+
+/* content 1 */
+
+.content-1-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.content-1-left img {
+    width: 100%;
+}
+
+.content-1-mid img {
+    width: 61%;
+    margin-bottom: 20px;
+}
+
+.content-1-right img {
+    width: 61%;
+    margin-bottom: 20px;
+}
+
+/* content 2 */
+
+.content-2-title {
+    margin-bottom: 40px;
+}
+
+.content-2-detail {
+    margin-left: 90px;
+}
+
+.content-2-detail img {
+    width: 65%;
+    height: 230px;
+}
+
+.content-2-detail h3 {
+    color: orange;
+}
+
+/* content 3 */
+
+.content-3 {
+    width: 98%;
+    margin-left: 20px;
+}
+
+.content-3 img {
+    width: 100%;
+}
+
+/* footer */
+
+.footer {
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #0EC0C3;
+}
+
+@media screen and (max-width: 767.98px) {
+    .header-title {
+        color: red;
+        font-style: italic;
+        font-weight: bolder;
+        margin-top: 0px;
+    }
+
+    .header-logo img {
+        width: 30%;
+        height: 140px;
+        margin-top: 15px;
+    }
+
+    .header-search {
+        width: 96%;
+        margin-top: 3px;
+        margin-left: 18px;
+    }
+
+    .menu {
+        width: 101%;
+    }
+
+    .title {
+        text-align: center;
+        color: #0EC0C3;
+        font-size: 61px;
+    }
+
+    .content-1-mid img {
+        width: 98%;
+        margin-bottom: 20px;
+        margin-left: 10px;
+        height: 430px;
+    }
+
+    .content-1-right img {
+        width: 98%;
+        margin-bottom: 20px;
+        margin-left: 10px;
+        height: 430px;
+    }
+
+
+    .content-2-detail img {
+        width: 114%;
+        height: 520px;
+        margin-left: -93px;
+    }
+
+    .content-2-detail {
+        margin-left: 133px;
+    }
+
+    .content-3 img {
+        width: 102%;
+        margin-left: -20px;
+    }
+}
